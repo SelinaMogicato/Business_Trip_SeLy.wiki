@@ -8,10 +8,11 @@ Anschliessend haben wir zusammen die wichtigsten Use Cases bestimmt und daraus u
 
 Lysandro hat sich um die IPERKA-Dokumentation im GitHub-Wiki gekuemmert. Selina hat in der Zwischenzeit das GitHub-Repository erstellt und den Initial Commit gemacht. Sie hat dabei sowohl das Frontend mit React als auch das Backend mit Java Spring Boot grundlegend vorbereitet.
 
-### Reflexion
+#### Reflexion
 
 Zu Beginn war das Verstaendnis des Projekts etwas schwierig. Doch durch das gemeinsame Arbeiten und den offenen Austausch im Team konnten wir diese Anfangshuerde gut bewaeltigen.
 
 Selina hatte einige Probleme beim Aufsetzen des Frontends. Drei Mal musste sie das Projekt neu starten, was sehr zeitaufwaendig und frustrierend war. Letztlich hat sie es aber geschafft, ein funktionierendes Grundgeruest bereitzustellen.
 
 Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturiert anzugehen.
+--- 
