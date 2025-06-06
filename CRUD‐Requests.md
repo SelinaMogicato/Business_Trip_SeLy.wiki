@@ -15,6 +15,8 @@ Das ist der Durchgang welchen wir benutzen werden um alle CRUD-Anfragen mit Post
  
 ## 👥 **User Endpoints**
  
+![image](https://github.com/user-attachments/assets/107e304b-3c73-453c-91d3-dbd0a03f259b)
+
 ### **1. Get All Users**
  
 ```plaintext
@@ -75,6 +77,8 @@ Headers: Content-Type: application/json
  
 ## ✈️ **Business Trip Endpoints**
  
+![image](https://github.com/user-attachments/assets/4ff5ea85-a788-41db-8a4c-e6e378e24d3c)
+
 ### **7. Get All Trips**
  
 ```plaintext
@@ -131,6 +135,7 @@ Headers: Content-Type: application/json
 ---
  
 ## 📋 **Booking Endpoints**
+![image](https://github.com/user-attachments/assets/f5eaca5a-6f95-4108-a43f-e51d7044ce10)
  
 ### **12. Get All Bookings**
  
@@ -194,6 +199,8 @@ Headers: Content-Type: application/json
  
 ## 💰 **Expense Endpoints**
  
+![image](https://github.com/user-attachments/assets/3fc9d907-b7b7-4753-89fb-7e9e76ee54a7)
+
 ### **18. Get All Expenses**
  
 ```plaintext
@@ -247,59 +254,3 @@ DELETE http://localhost:8080/api/expenses/1
 Headers: Content-Type: application/json
 ```
  
----
- 
-## 🤝 **Meeting Endpoints**
- 
-### **23. Get All Meetings**
- 
-```plaintext
-GET http://localhost:8080/api/meetings
-Headers: Content-Type: application/json
-```
- 
-### **24. Get Meeting by ID**
- 
-```plaintext
-GET http://localhost:8080/api/meetings/1
-Headers: Content-Type: application/json
-```
- 
-### **25. Create Meeting**
- 
-```plaintext
-POST http://localhost:8080/api/meetings
-Headers: Content-Type: application/json
-Body (JSON):
-{
-  "title": "Client Presentation",
-  "description": "Presenting our new product to the client",
-  "businessTrip": {
-    "id": 1
-  }
-}
-```
- 
-### **26. Update Meeting**
- 
-```plaintext
-PUT http://localhost:8080/api/meetings/1
-Headers: Content-Type: application/json
-Body (JSON):
-{
-  "title": "Updated Client Meeting",
-  "description": "Updated meeting description",
-  "businessTrip": {
-    "id": 1
-  }
-}
-```
- 
-### **27. Delete Meeting**
- 
-```plaintext
-DELETE http://localhost:8080/api/meetings/1
-Headers: Content-Type: application/json
-```
- 
----
