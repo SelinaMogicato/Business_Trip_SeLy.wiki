@@ -23,21 +23,21 @@ Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturie
 Diese Woche haben wir an zwei grossen Themen gearbeitet:
 
 1. **Grundfunktionen**  
-   Wir haben die CRUD-Funktionen umgesetzt, die benoetigten Formulare erstellt und diese mit dem Backend verbunden.
+   Wir haben die CRUD-Funktionen umgesetzt, die benötigten Formulare erstellt und diese mit dem Backend verbunden.
 
 2. **Erweiterungen**  
-   Wir haben die Logik fuer die Spesen eingebaut, die Teilnehmerfunktionen hinzugefuegt und die verschiedenen Entitaeten sinnvoll miteinander verknuepft.
+   Wir haben die Logik für die Spesen eingebaut, die Teilnehmerfunktionen hinzugefügt und die verschiedenen Entitäten sinnvoll miteinander verknüpft.
 
-Alle geplanten Funktionen konnten wir erfolgreich umsetzen. Selina hat bereits am Wochenende weiter am Code gearbeitet. Lysandro hat die Planung im Wiki fertiggestellt. Heute haben wir unsere Arbeiten zusammengetragen und uns gegenseitig erklaert, wer was wie und wo umgesetzt hat.
+Alle geplanten Funktionen konnten wir erfolgreich umsetzen. Selina hat bereits am Wochenende weiter am Code gearbeitet. Lysandro hat die Planung im Wiki fertiggestellt. Heute haben wir unsere Arbeiten zusammengetragen und uns gegenseitig erklärt, wer was wie und wo umgesetzt hat.
 
-Ein weiterer wichtiger Punkt war das Testen der API-Endpunkte mit Postman. Das war ein grosser Aufwand, da wir alle Requests haendisch durchgehen mussten. Anschliessend haben wir die Tests in ein JSON-File exportiert, sodass sie in die Abgabe integriert werden können. Dieses File liegt nun in unserem Git-Repository.
+Ein weiterer wichtiger Punkt war das Testen der API-Endpunkte mit Postman. Das war ein grosser Aufwand, da wir alle Requests händisch durchgehen mussten. Anschliessend haben wir die Tests in ein JSON-File exportiert, sodass sie in die Abgabe integriert werden können. Dieses File liegt nun in unserem Git-Repository.
 
 Zusätzlich haben wir im Wiki eine eigene Seite erstellt, auf der wir die wichtigsten Funktionen dokumentiert und Screenshots eingefügt haben.
 
 #### Reflexion
 
-Zu Beginn hatten wir ein technisches Problem: Beim Klonen des Repositories konnte Lysandro wegen einer inkompatiblen Java-Version das Projekt nicht pullen. Nachdem wir das Problem gefunden hatten, konnten wir es aber loesen.
+Zu Beginn hatten wir ein technisches Problem: Beim Klonen des Repositories konnte Lysandro wegen einer inkompatiblen Java-Version das Projekt nicht pullen. Nachdem wir das Problem gefunden hatten, konnten wir es aber lösen.
 
-Es hat uns viel Spass gemacht zu sehen, wie das Projekt Schritt fuer Schritt vorankommt. Besonders motivierend war, dass wir dabei vieles aus dem Basislehrjahr anwenden konnten und auch ein wenig experimentieren konnten. Das hat uns ermutigt und motiviert, weiter an der App zu arbeiten.
+Es hat uns viel Spass gemacht zu sehen, wie das Projekt Schritt für Schritt vorankommt. Besonders motivierend war, dass wir dabei vieles aus dem Basislehrjahr anwenden konnten und auch ein wenig experimentieren konnten. Das hat uns ermutigt und motiviert, weiter an der App zu arbeiten.
 
 
