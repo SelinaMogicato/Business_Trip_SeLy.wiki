@@ -15,7 +15,7 @@ Das ist der Durchgang welchen wir benutzen werden um alle CRUD-Anfragen mit Post
  
 ## 👥 **User Endpoints**
  
-![image](https://github.com/user-attachments/assets/107e304b-3c73-453c-91d3-dbd0a03f259b)
+![image](https://github.com/user-attachments/assets/3516da95-c471-4fd4-9814-5735bc697433)
 
 ### **1. Get All Users**
  
