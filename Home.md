@@ -145,6 +145,8 @@ Dadurch bleibt die Struktur übersichtlich, auch wenn alles im selben Repo ist.
 
 Unsere Skizzen wurden mit **Figma** erstellt. Sie helfen uns, das UI-Konzept im Voraus zu planen und alle Komponenten strukturiert aufzubauen.
 
+https://github.com/SelinaMogicato/Business_Trip_SeLy/wiki/Skizze
+
 ### Testdaten
 
 Aktuell verwenden wir die mitgelieferten Projektdaten, haben aber noch keine eigenen erstellt. Diese werden durch eigene Testdaten ersetzt, sobald unser Datenmodell vollständig steht.
