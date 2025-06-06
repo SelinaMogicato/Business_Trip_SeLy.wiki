@@ -2,6 +2,8 @@
 
 > **Ziel:** Alle CRUD-Endpoints der BusinessTrips API wurden mit Postman getestet und die Ergebnisse hier dokumentiert.
 
+## Das Request-File befindet sich im Git-Repo
+
 ## Testaufbau
 
 - **Tool:** Postman  
