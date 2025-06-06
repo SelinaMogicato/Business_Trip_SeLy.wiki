@@ -7,7 +7,7 @@ Das ist der Durchgang welchen wir benutzen werden um alle CRUD-Anfragen mit Post
 5. **Create Meeting** (endpoint #25)
 6. **Test GET endpoints** to verify data
 7. **Test UPDATE endpoints** to modify data
-8. **Test DELETE endpoints** (be careful!)
+8. **Test DELETE endpoints**
 
 ### **Base URL**: `http://localhost:8080`
  
