@@ -1,51 +1,24 @@
-**Alle Requests liegen als File in unserem Repository auf GitHub.**
+# BusinessTrips API – CRUD Tests mit Postman
 
-Das ist der Durchgang welchen wir benutzen werden um alle CRUD-Anfragen mit Postman zu testen.
+> **Ziel:** Alle CRUD-Endpoints der BusinessTrips API wurden mit Postman getestet und die Ergebnisse hier dokumentiert.
 
-1. **Create User** (endpoint #4)
-2. **Create Business Trip** (endpoint #9)
-3. **Create Booking** (endpoint #15)
-4. **Create Expense** (endpoint #20)
-5. **Create Meeting** (endpoint #25)
-6. **Test GET endpoints** to verify data
-7. **Test UPDATE endpoints** to modify data
-8. **Test DELETE endpoints**
+## Testaufbau
 
-### **Base URL**: `http://localhost:8080`
- 
+- **Tool:** Postman  
+- **Base URL:** `http://localhost:8080`  
+- **Reihenfolge:** User → Trips → Booking → Expenses → Meeting  
+- **Dokumentation:** Screenshot je Endpoint  
+
 ---
- 
-## 👥 **User Endpoints**
- 
-![image](https://github.com/user-attachments/assets/3516da95-c471-4fd4-9814-5735bc697433)
 
-### **1. Get All Users**
- 
-```plaintext
-GET http://localhost:8080/api/users
-Headers: Content-Type: application/json
-```
- 
-### **2. Get User by ID**
- 
-```plaintext
-GET http://localhost:8080/api/users/1
-Headers: Content-Type: application/json
-```
- 
-### **3. Get User by Email**
- 
-```plaintext
-GET http://localhost:8080/api/users/email/john.doe@example.com
-Headers: Content-Type: application/json
-```
- 
-### **4. Create User**
- 
-```plaintext
-POST http://localhost:8080/api/users
-Headers: Content-Type: application/json
-Body (JSON):
+## User Endpoints
+
+### Create User
+
+- **Endpoint:** `POST /api/users`  
+- **Beispiel-Request:**
+
+```json
 {
   "email": "jane.smith@example.com",
   "firstName": "Jane",
@@ -53,13 +26,21 @@ Body (JSON):
   "department": "Marketing"
 }
 ```
- 
-### **5. Update User**
- 
-```plaintext
-PUT http://localhost:8080/api/users/1
-Headers: Content-Type: application/json
-Body (JSON):
+
+### Get All Users
+
+- **Endpoint:** `GET /api/users`  
+
+### Get User by ID
+
+- **Endpoint:** `GET /api/users/{id}`  
+
+### Update User
+
+- **Endpoint:** `PUT /api/users/{id}`  
+- **Beispiel-Request:**
+
+```json
 {
   "email": "john.updated@example.com",
   "firstName": "John",
@@ -67,40 +48,23 @@ Body (JSON):
   "department": "IT"
 }
 ```
- 
-### **6. Delete User**
- 
-```plaintext
-DELETE http://localhost:8080/api/users/1
-Headers: Content-Type: application/json
-```
- 
----
- 
-## ✈️ **Business Trip Endpoints**
- 
-![image](https://github.com/user-attachments/assets/4ff5ea85-a788-41db-8a4c-e6e378e24d3c)
 
-### **7. Get All Trips**
- 
-```plaintext
-GET http://localhost:8080/api/trips
-Headers: Content-Type: application/json
-```
- 
-### **8. Get Trip by ID**
- 
-```plaintext
-GET http://localhost:8080/api/trips/1
-Headers: Content-Type: application/json
-```
- 
-### **9. Create Trip**
- 
-```plaintext
-POST http://localhost:8080/api/trips
-Headers: Content-Type: application/json
-Body (JSON):
+### Delete User
+
+- **Endpoint:** `DELETE /api/users/{id}`  
+
+![image](https://github.com/user-attachments/assets/3516da95-c471-4fd4-9814-5735bc697433)
+
+---
+
+## Business Trip Endpoints
+
+### Create Trip
+
+- **Endpoint:** `POST /api/businesstrips`  
+- **Beispiel-Request:**
+
+```json
 {
   "title": "Tech Conference Berlin",
   "description": "Annual technology conference in Berlin",
@@ -110,149 +74,131 @@ Body (JSON):
   "maxParticipants": 25
 }
 ```
- 
-### **10. Update Trip**
- 
-```plaintext
-PUT http://localhost:8080/api/trips/1
-Headers: Content-Type: application/json
-Body (JSON):
-{
-  "title": "Updated Tech Conference",
-  "description": "Updated description for the conference",
-  "startTrip": "2025-07-16T09:00:00",
-  "endTrip": "2025-07-18T18:00:00",
-  "location": "Munich, Germany",
-  "maxParticipants": 30
-}
-```
- 
-### **11. Delete Trip**
- 
-```plaintext
-DELETE http://localhost:8080/api/trips/1
-Headers: Content-Type: application/json
-```
- 
+
+### Get All Trips
+
+- **Endpoint:** `GET /api/businesstrips`  
+
+### Get Trip by ID
+
+- **Endpoint:** `GET /api/businesstrips/{id}`  
+
+### Update Trip
+
+- **Endpoint:** `PUT /api/businesstrips/{id}`  
+
+### Delete Trip
+
+- **Endpoint:** `DELETE /api/businesstrips/{id}`  
+
+![image](https://github.com/user-attachments/assets/4ff5ea85-a788-41db-8a4c-e6e378e24d3c) 
+
 ---
- 
-## 📋 **Booking Endpoints**
-![image](https://github.com/user-attachments/assets/f5eaca5a-6f95-4108-a43f-e51d7044ce10)
- 
-### **12. Get All Bookings**
- 
-```plaintext
-GET http://localhost:8080/api/bookings
-Headers: Content-Type: application/json
-```
- 
-### **13. Get Booking by ID**
- 
-```plaintext
-GET http://localhost:8080/api/bookings/1
-Headers: Content-Type: application/json
-```
- 
-### **14. Get Bookings by User ID**
- 
-```plaintext
-GET http://localhost:8080/api/bookings/user/1
-Headers: Content-Type: application/json
-```
- 
-### **15. Create Booking**
- 
-```plaintext
-POST http://localhost:8080/api/bookings
-Headers: Content-Type: application/json
-Body (JSON):
+
+## Booking Endpoints
+
+### Create Booking
+
+- **Endpoint:** `POST /api/bookings`  
+- **Beispiel-Request:**
+
+```json
 {
-  "user": {
-    "id": 1
-  },
-  "businessTrip": {
-    "id": 1
-  },
+  "user": { "id": 1 },
+  "businessTrip": { "id": 1 },
   "notes": "Looking forward to this trip!",
   "status": "PENDING"
 }
 ```
- 
-### **16. Update Booking**
- 
-```plaintext
-PUT http://localhost:8080/api/bookings/1
-Headers: Content-Type: application/json
-Body (JSON):
-{
-  "status": "CONFIRMED",
-  "notes": "Booking confirmed and ready to go!"
-}
-```
- 
-### **17. Delete Booking**
- 
-```plaintext
-DELETE http://localhost:8080/api/bookings/1
-Headers: Content-Type: application/json
-```
- 
----
- 
-## 💰 **Expense Endpoints**
- 
-![image](https://github.com/user-attachments/assets/3fc9d907-b7b7-4753-89fb-7e9e76ee54a7)
 
-### **18. Get All Expenses**
- 
-```plaintext
-GET http://localhost:8080/api/expenses
-Headers: Content-Type: application/json
-```
- 
-### **19. Get Expense by ID**
- 
-```plaintext
-GET http://localhost:8080/api/expenses/1
-Headers: Content-Type: application/json
-```
- 
-### **20. Create Expense**
- 
-```plaintext
-POST http://localhost:8080/api/expenses
-Headers: Content-Type: application/json
-Body (JSON):
+### Get All Bookings
+
+- **Endpoint:** `GET /api/bookings`  
+
+### Get Booking by ID
+
+- **Endpoint:** `GET /api/bookings/{id}`  
+
+### Get Bookings by User ID
+
+- **Endpoint:** `GET /api/bookings/user/{userId}`  
+
+### Update Booking
+
+- **Endpoint:** `PUT /api/bookings/{id}`  
+
+### Delete Booking
+
+- **Endpoint:** `DELETE /api/bookings/{id}`  
+
+![image](https://github.com/user-attachments/assets/f5eaca5a-6f95-4108-a43f-e51d7044ce10)
+
+---
+
+## Expense Endpoints
+
+### Create Expense
+
+- **Endpoint:** `POST /api/expenses`  
+- **Beispiel-Request:**
+
+```json
 {
   "description": "Hotel accommodation",
   "amount": 150.50,
   "date": "2025-06-06",
-  "businessTrip": {
-    "id": 1
-  }
+  "businessTrip": { "id": 1 }
 }
 ```
- 
-### **21. Update Expense**
- 
-```plaintext
-PUT http://localhost:8080/api/expenses/1
-Headers: Content-Type: application/json
-Body (JSON):
+
+### Get All Expenses
+
+- **Endpoint:** `GET /api/expenses`  
+
+### Get Expense by ID
+
+- **Endpoint:** `GET /api/expenses/{id}`  
+
+### Update Expense
+
+- **Endpoint:** `PUT /api/expenses/{id}`  
+
+### Delete Expense
+
+- **Endpoint:** `DELETE /api/expenses/{id}`  
+
+![image](https://github.com/user-attachments/assets/3fc9d907-b7b7-4753-89fb-7e9e76ee54a7)
+
+---
+
+## Meeting Endpoints
+
+### Create Meeting
+
+- **Endpoint:** `POST /api/meetings`  
+- **Beispiel-Request:**
+
+```json
 {
-  "description": "Updated hotel cost",
-  "amount": 175.00,
-  "date": "2025-06-06",
-  "businessTrip": {
-    "id": 1
-  }
+  "title": "Client Presentation",
+  "description": "Presenting our new product to the client",
+  "businessTrip": { "id": 1 }
 }
 ```
- 
-### **22. Delete Expense**
- 
-```plaintext
-DELETE http://localhost:8080/api/expenses/1
-Headers: Content-Type: application/json
-```
- 
+
+### Get All Meetings
+
+- **Endpoint:** `GET /api/meetings`  
+
+### Get Meeting by ID
+
+- **Endpoint:** `GET /api/meetings/{id}`  
+
+### Update Meeting
+
+- **Endpoint:** `PUT /api/meetings/{id}`  
+
+### Delete Meeting
+
+- **Endpoint:** `DELETE /api/meetings/{id}`  
+
