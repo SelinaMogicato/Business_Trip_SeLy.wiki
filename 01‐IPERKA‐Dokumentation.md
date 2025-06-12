@@ -145,7 +145,7 @@ Dadurch bleibt die Struktur übersichtlich, auch wenn alles im selben Repo ist.
 
 Unsere Skizzen wurden mit **Figma** erstellt. Sie helfen uns, das UI-Konzept im Voraus zu planen und alle Komponenten strukturiert aufzubauen.
 
-https://github.com/SelinaMogicato/Business_Trip_SeLy/wiki/Skizze
+[Skizzen](https://github.com/SelinaMogicato/Business_Trip_SeLy/wiki/02%E2%80%90Skizze)
 
 ### Testdaten
 
