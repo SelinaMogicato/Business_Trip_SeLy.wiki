@@ -2,7 +2,7 @@
 
 > **Ziel:** Alle CRUD-Endpoints der BusinessTrips API wurden mit Postman getestet und die Ergebnisse hier dokumentiert.
 
-> Hier findet Ihr die [Postman Collection](https://github.com/SelinaMogicato/Business_Trip_SeLy/blob/develop/Business_Trip.postman_collection.json)
+> Hier findet ihr die [Postman-Collection](https://github.com/SelinaMogicato/Business_Trip_SeLy/blob/develop/Business_Trip.postman_collection.json)
 
 ## Das Request-File befindet sich im Git-Repo
 
