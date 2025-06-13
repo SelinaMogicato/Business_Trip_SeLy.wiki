@@ -68,9 +68,9 @@ Das Ziel ist die Umsetzung einer funktionsfähigen Web-Applikation zur Verwaltun
 | 1     | Projektstart und Planung | Use-Cases und User-Stories schreiben, Frontend- und Backend-Setup, Wireframes |
 | 2     | Grundfunktionen        | CRUD-Funktionen umsetzen, Formulare erstellen und verbinden              |
 | 3     | Erweiterungen          | Spesen-Logik, Teilnehmerfunktionen, Verknüpfungen                        |
-| 4     | Styling und Doku starten | Design verfeinern (Buttons, Layout), Dokumentation und Präsentation beginnen |
-| 5     | Testphase              | REST-Tests mit Postman, UI testen, kleine Korrekturen                    |
-| 6     | Abgabe und Präsentation  | Projektabschluss, Live-Demo, Lernjournal, Vorstellung                    |
+| 3     | Styling und Doku starten | Design verfeinern (Buttons, Layout), Dokumentation und Präsentation beginnen |
+| 4     | Testphase              | REST-Tests mit Postman, UI testen, kleine Korrekturen                    |
+| 5 + 6     | Fachgespräch und Präsentation  | Projektabschluss, Live-Demo, Lernjournal, Vorstellung, Fachgespräch                    |
 
 ---
 
