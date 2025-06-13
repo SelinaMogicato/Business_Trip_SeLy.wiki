@@ -54,7 +54,10 @@ Lysandro hatte Freude an der Gestaltung der PowerPoint und hat Selina beim Teste
 
 Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war unser bester Freund – damit konnten wir das Problem eingrenzen und letztlich lösen. Es war sehr motivierend zu sehen, dass sich Geduld und genaues Hinsehen auszahlen.
 
+Ausserdem hat uns die enge Zusammenarbeit als Team weitergebracht. Wir konnten uns gegenseitig unterstützen, Probleme gemeinsam analysieren und Lösungen schneller finden. Besonders beim Troubleshooting war es hilfreich, unterschiedliche Blickwinkel einzubringen.
 
-Selina hatte einige Probleme beim Aufsetzen des Frontends. Drei Mal musste sie das Projekt neu starten, was sehr zeitaufwändig und frustrierend war. Letztlich hat sie es aber geschafft, ein funktionierendes Grundgerüst bereitzustellen.
+Das Feintuning beim Styling und die Gestaltung der Präsentation hat uns gezeigt, wie viel Liebe zum Detail in ein Projekt fliesst, damit es am Ende professionell wirkt. Dabei haben wir gelernt, wie wichtig es ist, technische Umsetzung und visuelles Design im Gleichgewicht zu halten.
+
+Auch das Dokumentieren fiel uns diese Woche leichter als zu Beginn. Wir haben gemerkt, dass es sich lohnt, die Schritte direkt zu notieren – so bleibt der Überblick erhalten und das Nachtragen wird einfacher. Insgesamt sind wir stolz auf den Fortschritt und fühlen uns immer sicherer im Umgang mit React, Java Spring Boot und Projektarbeit im Allgemeinen.
 
 ---
