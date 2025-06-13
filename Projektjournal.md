@@ -52,7 +52,7 @@ Lysandro hatte Freude an der Gestaltung der PowerPoint und hat Selina beim Teste
 
 #### Reflexion
 
-Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war unser bester Freund – damit konnten wir das Problem eingrenzen und letztlich lösen. Es war sehr motivierend zu sehen, dass sich Geduld und genaues Hinsehen auszahlen.
+Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war unser bester Freund, damit konnten wir das Problem eingrenzen und letztlich lösen. Es war sehr motivierend zu sehen, dass sich Geduld und genaues Hinsehen auszahlen.
 
 Ausserdem hat uns die enge Zusammenarbeit als Team weitergebracht. Wir konnten uns gegenseitig unterstützen, Probleme gemeinsam analysieren und Lösungen schneller finden. Besonders beim Troubleshooting war es hilfreich, unterschiedliche Blickwinkel einzubringen.
 
