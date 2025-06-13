@@ -12,25 +12,6 @@ Lysandro hat sich um die IPERKA-Dokumentation im GitHub-Wiki gekümmert. Selina 
 
 Zu Beginn war das Verständnis des Projekts etwas schwierig. Doch durch das gemeinsame Arbeiten und den offenen Austausch im Team konnten wir diese Anfangshürde gut bewältigen.
 
-## Woche 3 – Präsentation und Debugging – 06.06.2025
-
-Am heutigen Tag haben wir mit der Präsentation begonnen. Wir haben ein klares und einheitliches Design für alle Folien festgelegt und auch bereits mit dem Inhalt gestartet.
-
-Im Projekt selbst haben wir mehrere kleinere Probleme gelöst. Eines davon betraf sogenannte "pending"-Tags, die wir zwar eingeführt hatten, aber nicht korrekt integriert waren. Diese mussten wir wieder entfernen, was etwas tricky war, da sie an vielen Stellen verwendet wurden.
-
-Das grösste Problem war jedoch, dass das Datum bei den Trips nicht korrekt angezeigt wurde – besser gesagt, es wurde gar nicht angezeigt. Selina war ziemlich frustriert, da es bei den Expenses problemlos funktioniert hat, aber bei den Trips nicht. Das hat sie zusätzlich verwirrt. Nach langem Suchen und vielen `console.log`-Ausgaben hat sie herausgefunden, dass das Datum als Array zurückgegeben wurde. Daraufhin hat sie die gesamte Logik so umgeschrieben, dass ein Array als Response verarbeitet wird. Am Ende war sie sehr glücklich, dass sie das Problem lösen konnte.
-
-Lysandro hatte Freude an der Gestaltung der PowerPoint und hat Selina beim Testen und Debuggen unterstützt. Er hat stets mitgeholfen, Bugs zu finden und Lösungsvorschläge einzubringen.
-
-#### Reflexion
-
-Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war unser bester Freund – damit konnten wir das Problem eingrenzen und letztlich lösen. Es war sehr motivierend zu sehen, dass sich Geduld und genaues Hinsehen auszahlen.
-
-
-Selina hatte einige Probleme beim Aufsetzen des Frontends. Drei Mal musste sie das Projekt neu starten, was sehr zeitaufwändig und frustrierend war. Letztlich hat sie es aber geschafft, ein funktionierendes Grundgerüst bereitzustellen.
-
-Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturiert anzugehen.
-
 --- 
 
 ## Woche 2 – Grundfunktionen und Erweiterungen – 06.06.2025
@@ -55,4 +36,23 @@ Zu Beginn hatten wir ein technisches Problem: Beim Klonen des Repositories konnt
 
 Es hat uns viel Spass gemacht zu sehen, wie das Projekt Schritt für Schritt vorankommt. Besonders motivierend war, dass wir dabei vieles aus dem Basislehrjahr anwenden konnten und auch ein wenig experimentieren konnten. Das hat uns ermutigt und motiviert, weiter an der App zu arbeiten.
 
+---
+## Woche 3 – Präsentation und Debugging – 06.06.2025
 
+Am heutigen Tag haben wir mit der Präsentation begonnen. Wir haben ein klares und einheitliches Design für alle Folien festgelegt und auch bereits mit dem Inhalt gestartet.
+
+Im Projekt selbst haben wir mehrere kleinere Probleme gelöst. Eines davon betraf sogenannte "pending"-Tags, die wir zwar eingeführt hatten, aber nicht korrekt integriert waren. Diese mussten wir wieder entfernen, was etwas tricky war, da sie an vielen Stellen verwendet wurden.
+
+Das grösste Problem war jedoch, dass das Datum bei den Trips nicht korrekt angezeigt wurde – besser gesagt, es wurde gar nicht angezeigt. Selina war ziemlich frustriert, da es bei den Expenses problemlos funktioniert hat, aber bei den Trips nicht. Das hat sie zusätzlich verwirrt. Nach langem Suchen und vielen `console.log`-Ausgaben hat sie herausgefunden, dass das Datum als Array zurückgegeben wurde. Daraufhin hat sie die gesamte Logik so umgeschrieben, dass ein Array als Response verarbeitet wird. Am Ende war sie sehr glücklich, dass sie das Problem lösen konnte.
+
+Lysandro hatte Freude an der Gestaltung der PowerPoint und hat Selina beim Testen und Debuggen unterstützt. Er hat stets mitgeholfen, Bugs zu finden und Lösungsvorschläge einzubringen.
+
+#### Reflexion
+
+Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war unser bester Freund – damit konnten wir das Problem eingrenzen und letztlich lösen. Es war sehr motivierend zu sehen, dass sich Geduld und genaues Hinsehen auszahlen.
+
+
+Selina hatte einige Probleme beim Aufsetzen des Frontends. Drei Mal musste sie das Projekt neu starten, was sehr zeitaufwändig und frustrierend war. Letztlich hat sie es aber geschafft, ein funktionierendes Grundgerüst bereitzustellen.
+
+Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturiert anzugehen.
+---
