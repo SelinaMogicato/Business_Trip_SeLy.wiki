@@ -35,6 +35,9 @@ Zusätzlich haben wir im Wiki eine eigene Seite erstellt, auf der wir die wichti
 Zu Beginn hatten wir ein technisches Problem: Beim Klonen des Repositories konnte Lysandro wegen einer inkompatiblen Java-Version das Projekt nicht pullen. Nachdem wir das Problem gefunden hatten, konnten wir es aber lösen.
 
 Es hat uns viel Spass gemacht zu sehen, wie das Projekt Schritt für Schritt vorankommt. Besonders motivierend war, dass wir dabei vieles aus dem Basislehrjahr anwenden konnten und auch ein wenig experimentieren konnten. Das hat uns ermutigt und motiviert, weiter an der App zu arbeiten.
+Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturiert anzugehen.
+
+
 
 ---
 ## Woche 3 – Präsentation und Debugging – 06.06.2025
@@ -54,5 +57,4 @@ Heute wurde uns erneut bewusst, wie wichtig das Debugging ist. `console.log` war
 
 Selina hatte einige Probleme beim Aufsetzen des Frontends. Drei Mal musste sie das Projekt neu starten, was sehr zeitaufwändig und frustrierend war. Letztlich hat sie es aber geschafft, ein funktionierendes Grundgerüst bereitzustellen.
 
-Wir sind zufrieden mit dem Start und motiviert, die weiteren Schritte strukturiert anzugehen.
 ---
