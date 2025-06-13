@@ -10,7 +10,7 @@ Lysandro hat sich um die IPERKA-Dokumentation im GitHub-Wiki gekümmert. Selina 
 
 #### Reflexion
 
-Zu Beginn war das Verständnis des Projekts etwas schwierig. Doch durch das gemeinsame Arbeiten und den offenen Austausch im Team konnten wir diese Anfangshürde gut bewältigen.
+Zu Beginn war das Verständnis des Projekts etwas schwierig, da es Verwirrungen bei den Aufträgen gab, ob es jetzt ein Projekt oder zwei sein sollten. Eines für 293 und eines für 431. Es stellte sich heraus, dass man auch beide zusammennehmen kann, was wir auch so umsetzen werden. Durch das gemeinsame Arbeiten und den offenen Austausch im Team konnten wir diese Anfangshürde gut bewältigen. Wir haben von Anfang an die Aufgaben klar aufgeteilt und eine stabile Planung ausgearbeitet, was hoffentlich zu unserem Erfolg beitragen wird.
 
 --- 
 
