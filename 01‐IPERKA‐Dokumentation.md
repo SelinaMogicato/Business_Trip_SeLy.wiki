@@ -10,7 +10,7 @@ Die App richtet sich an **Mitarbeitende**, die Geschäftsreisen planen oder dara
 
 - Reisen erfassen und auf einer separaten Seite anzeigen  
 - Spesen eingeben, die automatisch berechnet und separat dargestellt werden  
-- Für jede Reise soll die Anzahl der teilnehmenden Mitarbeitenden ersichtlich sein
+- Für jede Reise soll das Datum angegeben werden können / den Zeitraum der Reise.
 
 ### Rahmenbedingungen
 
