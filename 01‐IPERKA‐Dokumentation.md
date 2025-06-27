@@ -53,11 +53,11 @@ Das Ziel ist die Umsetzung einer funktionsfähigen Web-Applikation zur Verwaltun
 | Aufgabe                        | Lysandro        | Selina                  |
 |-------------------------------|-----------------|--------------------------|
 | Projektstart & Planung        | ✅ gemeinsam     | ✅ gemeinsam             |
-| Frontend                      | 🔲 Grundstruktur | 🟩 Styling & Komponenten |
-| Backend                       | 🟨 API, Datenmodell | 🔲 Unterstützung bei Logik |
+| Frontend                      | 🔲 Unterstützung| ✅ |
+| Backend                       | 🟨 API, Datenmodell | 🔲 Unterstützung |
 | Use-Cases und User-Stories    | ✅ gemeinsam     | ✅ gemeinsam             |
-| GitHub Setup + Wiki           | ✅ gemeinsam     | ✅ gemeinsam             |
-| Tests (Postman, UI)           | ✅              | ✅                      |
+| GitHub Setup + Wiki           | ✅ gemeinsam     |🔲 |
+| Tests (Postman, UI)           | 🔲           | ✅                      |
 | Dokumentation und Präsentation| ✅ gemeinsam     | ✅ gemeinsam             |
 
 ---
