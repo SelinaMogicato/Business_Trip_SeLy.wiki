@@ -54,7 +54,7 @@ Das Ziel ist die Umsetzung einer funktionsfähigen Web-Applikation zur Verwaltun
 |-------------------------------|-----------------|--------------------------|
 | Projektstart & Planung        | ✅ gemeinsam     | ✅ gemeinsam             |
 | Frontend                      | 🔲 Unterstützung| ✅ |
-| Backend                       | 🟨 API, Datenmodell | 🔲 Unterstützung |
+| Backend                       | ✅ API, Datenmodell | 🔲 Unterstützung |
 | Use-Cases und User-Stories    | ✅ gemeinsam     | ✅ gemeinsam             |
 | GitHub Setup + Wiki           | ✅ gemeinsam     |🔲 |
 | Tests (Postman, UI)           | 🔲           | ✅                      |
